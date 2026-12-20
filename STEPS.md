@@ -14,7 +14,7 @@
    os.environ["GROQ_API_KEY"] = getpass.getpass("Groq key: ")
    from groq import Groq
    client = Groq(api_key=os.environ["GROQ_API_KEY"])
-   r = client.chat.completions.create(model="llama-3.3-70b-versatile", messages=[{"role": "user", "content": 'Return JSON only: {"tasks":[{"title":"...","minutes":30}]} with 3 tasks for the goal Pass math exam.'}], response_format={"type": "json_object"})
+   r = client.chat.completions.create(model="openai/gpt-oss-120b", messages=[{"role": "user", "content": 'Return JSON only: {"tasks":[{"title":"...","minutes":30}]} with 3 tasks for the goal Pass math exam.'}], response_format={"type": "json_object"})
    print(json.loads(r.choices[0].message.content))
 5. Cell 3 (tests every page):
    from streamlit.testing.v1 import AppTest
