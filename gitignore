@@ -1,0 +1,4 @@
+goal_manager_data.json
+.env
+__pycache__/
+.streamlit/secrets.toml
