@@ -1,4 +1,5 @@
 # My Goal Manager
+![Check](https://github.com/sananousheenedu/my-goal-manager/actions/workflows/check.yml/badge.svg)
 
 A simple system that helps students and individuals manage time, tasks and goals.
 
