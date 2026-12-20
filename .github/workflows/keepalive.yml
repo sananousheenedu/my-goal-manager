@@ -1,0 +1,10 @@
+name: Keep app awake
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -s -o /dev/null https://YOUR-APP.streamlit.app
